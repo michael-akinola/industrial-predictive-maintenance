@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local measurements and derived datasets
+/data/
+*.zip
+*.parquet
